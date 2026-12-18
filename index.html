@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Dhevira ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="heart">❤️</div>
+
+        <h1>Happy Birthday!</h1>
+
+        <h2>Dhevira Hanifa Sukma</h2>
+
+        <p>
+            Hari ini adalah hari yang spesial,
+            karena seseorang yang spesial sedang
+            bertambah usia.
+        </p>
+
+        <button onclick="openSurprise()">
+            Buka Kejutan 💌
+        </button>
+
+        <div id="surprise">
+
+            <h2>Untuk Dhevira kebanggaan aku ❤️</h2>
+
+            <p>
+                Selamat ulang tahun, sayanggkuu Dhevira!
+                Semoga di usia yang baru ini,
+                semua hal baik selalu datang
+                menghampirimu.
+            </p>
+
+            <p>
+                Semoga kamu selalu diberikan
+                kesehatan, kebahagiaan, kemudahan
+                dalam setiap langkah, dan semua
+                impianmu bisa tercapai.
+            </p>
+
+            <p>
+                Terima kasih sudah menjadi
+                seseorang yang begitu berarti buat aku.
+                Jangan lupa selalu bahagia, yaa cantik!
+            </p>
+
+            <h2>❤️ I Love You ❤️</h2>
+
+            <p>
+                With love,<br>
+                Lutfi, the who loves you. ❤️
+            </p>
+
+        </div>
+
+        <div class="footer">
+            Made with Lutfi ❤️ just for Dhevira
+        </div>
+
+    </div>
+</div>
+
+<script>
+function openSurprise() {
+    document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "floating-heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (15 + Math.random() * 25) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 400);
+
+function openLetter() {
+
+    document.getElementById("letter").style.display = "block";
+}
+</script>
+
+<!-- SURAT SPESIAL -->
+<div class="letter-section">
+
+    <h2>💌 A Little Letter For You</h2>
+
+    <button onclick="openLetter()">
+    Buka Surat 💌
+
+    </button>
+    <div id="letter" style="display: none;">
+        <h2>For You, Dhevira ❤️</h2>
+        <p>Happy Birthday, Dhevira!</p>
+
+    <p>
+        Happy Birthday, Dhevira Hanifa Sukma!
+        Semoga hari-harimu selalu dipenuhi kebahagiaan.
+        Terima kasih sudah menjadi seseorang yang spesial.
+        Jangan lupa bahagia selalu yaa! ❤️
+    </p>
+
+    <h3>With Love, Lutfi 💗</h3>
+</div>
+
+<!-- GALERI FOTO -->
+<div class="gallery">
+
+    <h2>Our Little Gallery 📸</h2>
+
+    <p>Seven pictures, countless memories ❤️</p>
+
+    <div class="gallery-images">
+
+        <img src="foto1.jpeg" alt="Kenangan 1">
+        <img src="foto2.jpeg" alt="Kenangan 2">
+        <img src="foto3.jpeg" alt="Kenangan 3">
+        <img src="foto4.jpeg" alt="Kenangan 4">
+        <img src="foto5.jpeg" alt="Kenangan 5">
+        <img src="foto6.jpeg" alt="Kenangan 6">
+        <img src="foto7.jpeg" alt="Kenangan 7">
+
+    </div>
+
+    <p>Every picture has its own story ❤️</p>
+
+</div>
+
+<!-- PENUTUP -->
+<div class="ending">
+    <h2>Once Again, Happy Birthday!</h2>
+    <h1>Dhevira ❤️</h1>
+    <p>Made with love by Lutfi.</p>
+</div>
+
+<div class="special-memory">
+    <div class="big-heart">❤️</div>
+
+    <h2>My Favorite Person</h2>
+
+    <p>
+        And my favorite memory is
+        every moment with you.
+    </p>
+
+    <h3>Always be happy, Dhevira ❤️</h3>
+    <p>— Lutfi</p>
+</div>
+</body>
+</html>
